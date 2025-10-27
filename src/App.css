@@ -1,38 +1,97 @@
-.App {
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap");
+
+.container {
   text-align: center;
+  max-width: 1000px;
+  padding: 2rem;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.header {
+  margin-bottom: 3rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.logo {
+  height: 6rem;
+  margin-bottom: 1rem;
+  filter: drop-shadow(0 0 1rem #646cffaa);
+  transition: transform 0.3s ease;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.logo:hover {
+  transform: scale(1.1);
 }
 
-.App-link {
+.title {
+  font-size: 2.5rem;
   color: #61dafb;
+  margin: 0.5rem 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.subtitle {
+  font-size: 1.1rem;
+  color: #aaa;
+  max-width: 700px;
+  margin: 0 auto;
 }
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: #202024;
+  border: 1px solid #2a2a2f;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #646cff;
+}
+
+.icon {
+  color: #646cff;
+  height: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.card h2 {
+  margin: 0.5rem 0;
+  font-size: 1.2rem;
+  color: #eaeaea;
+}
+
+.card p {
+  color: #aaa;
+  font-size: 0.95rem;
+}
+
+.button {
+  background: #646cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.button:hover {
+  background: #7b7fff;
+}
+
+.footer {
+  margin-top: 3rem;
+}
+
+.credits {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: #777;
+}
+
